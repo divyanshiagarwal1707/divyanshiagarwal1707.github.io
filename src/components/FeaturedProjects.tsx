@@ -291,37 +291,50 @@ function renderProjectPreview(projectId: string) {
     );
   }
 
-  // Law Firm Website Preview
+  // Jitendra Advocates Legal Website Preview
   return (
-    <div className="p-5 sm:p-7 bg-[#101017]">
+    <div className="p-5 sm:p-7 bg-gradient-to-br from-[#12121A] to-[#0B0B10]">
       {/* Top Bar */}
       <div className="flex items-center justify-between pb-3 border-b border-[#292930] text-xs font-mono">
         <div className="flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-[#E54B64]" />
           <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]" />
           <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]" />
-          <span className="ml-2 text-[#71717A]">lawfirm-advocates.org/consultation</span>
+          <a
+            href="https://jitendraadvocates.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-2 text-[#A1A1AA] hover:text-[#FF5E3A] transition-colors flex items-center gap-1"
+          >
+            <span>jitendraadvocates.netlify.app</span>
+            <ExternalLink size={10} />
+          </a>
         </div>
-        <span className="text-[#E05263] text-[10px] uppercase font-semibold bg-[#E05263]/10 px-2 py-0.5 rounded border border-[#E05263]/20">
-          Client Intake Flow
+        <span className="text-[#B9A47A] text-[10px] uppercase font-semibold bg-[#B9A47A]/10 px-2 py-0.5 rounded border border-[#B9A47A]/25">
+          Live Chambers Portal
         </span>
       </div>
 
-      {/* Corporate Law Visual */}
+      {/* Jitendra Advocates Card */}
       <div className="mt-4 space-y-4">
-        <div className="bg-[#171722] p-4 rounded-xl border border-[#292930] flex items-start gap-3">
-          <div className="p-2.5 rounded-lg bg-[#242436] text-amber-300">
-            <Scale size={24} />
+        <div className="bg-[#171724] p-4 rounded-xl border border-[#292930] flex items-center gap-4">
+          <div className="w-14 h-14 p-2 rounded-xl bg-[#0E0F16] border border-[#B9A47A]/30 flex items-center justify-center shrink-0 shadow-[0_0_15px_rgba(185,164,122,0.18)]">
+            <img
+              src="/jitendra-advocates-emblem.png"
+              alt="Jitendra Advocates Official Emblem"
+              className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(185,164,122,0.4)]"
+            />
           </div>
-          <div>
-            <span className="text-[10px] font-mono uppercase tracking-wider text-[#FF5E3A] block">
-              Corporate & Commercial Advisory
+          <div className="flex-1">
+            <span className="text-[10px] font-mono uppercase tracking-wider text-[#B9A47A] block font-semibold">
+              Civil & Criminal Litigation · Rajasthan High Court
             </span>
-            <h4 className="text-sm sm:text-base font-heading font-bold text-white">
-              Apex Corporate Law Partners
+            <h4 className="text-sm sm:text-base font-heading font-bold text-white flex items-baseline gap-2">
+              <span>Jitendra Advocates</span>
+              <span className="text-xs font-mono font-normal text-[#8E9CAE]">(Adv. Jitendra Agrawal)</span>
             </h4>
-            <p className="text-xs text-[#B7B7C3] mt-1">
-              Regulatory compliance, IP trademark protection, and contract dispute arbitration.
+            <p className="text-xs text-[#CBD5E1] mt-0.5 italic font-serif">
+              “Dignity in Representation, Precision in Legal Counsel.”
             </p>
           </div>
         </div>
@@ -329,31 +342,34 @@ function renderProjectPreview(projectId: string) {
         {/* 3-Step Booking Intake Illustration */}
         <div className="bg-[#0C0C12] p-4 rounded-xl border border-[#292930] space-y-3">
           <div className="flex items-center justify-between text-xs font-mono text-[#71717A]">
-            <span className="text-[#FF5E3A] font-semibold">Step 2 of 3: Consultation Schedule</span>
-            <span>Est. Review: 30 Mins</span>
+            <span className="text-[#FF5E3A] font-semibold">Chambers Consultation · Neem Ka Thana</span>
+            <span>Trial & Appellate</span>
           </div>
 
           <div className="grid grid-cols-3 gap-2 text-center text-xs">
             <div className="p-2 rounded bg-[#1B1B27] border border-[#292930] text-[#B7B7C3]">
-              <span className="block text-[10px] text-[#71717A]">Mon</span>
-              <span className="font-bold text-white">10:30 AM</span>
+              <span className="block text-[10px] text-[#71717A]">High Court</span>
+              <span className="font-bold text-white">Appellate</span>
             </div>
             <div className="p-2 rounded bg-[#FF5E3A]/20 border border-[#FF5E3A] text-white">
-              <span className="block text-[10px] text-[#FF5E3A]">Tue (Selected)</span>
-              <span className="font-bold">02:00 PM</span>
+              <span className="block text-[10px] text-[#FF5E3A]">Civil Law</span>
+              <span className="font-bold">Property</span>
             </div>
             <div className="p-2 rounded bg-[#1B1B27] border border-[#292930] text-[#B7B7C3]">
-              <span className="block text-[10px] text-[#71717A]">Wed</span>
-              <span className="font-bold text-white">04:30 PM</span>
+              <span className="block text-[10px] text-[#71717A]">Criminal</span>
+              <span className="font-bold text-white">Bail Defence</span>
             </div>
           </div>
 
-          <button
-            type="button"
-            className="w-full py-2 rounded-lg bg-[#F5F5F7] text-[#08080C] font-heading font-bold text-xs hover:bg-[#FF5E3A] hover:text-white transition-colors"
+          <a
+            href="https://jitendraadvocates.netlify.app/appointment"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full py-2.5 rounded-lg bg-[#F5F5F7] text-[#08080C] font-heading font-bold text-xs hover:bg-[#FF5E3A] hover:text-white transition-colors flex items-center justify-center gap-2"
           >
-            Confirm Legal Consultation Request
-          </button>
+            <span>Schedule Legal Consultation</span>
+            <ExternalLink size={12} />
+          </a>
         </div>
       </div>
     </div>

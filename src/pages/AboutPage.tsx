@@ -98,10 +98,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               <div className="p-4 rounded-xl bg-[#111116] border border-[#292930] space-y-1.5">
                 <div className="flex items-center gap-2 text-white font-heading font-bold text-sm">
                   <Briefcase size={16} className="text-rose-400" />
-                  <span>Guiding a Prospective Legal Client to a Booking (Law Firm Website)</span>
+                  <span>Guiding a Prospective Legal Client to a Booking (Jitendra Advocates)</span>
                 </div>
                 <p className="text-xs sm:text-sm text-[#B7B7C3] leading-relaxed">
-                  Legal clients often approach websites under stress. I structured practice areas around clear dilemmas and converted dense inquiry forms into a step-by-step consultation booking flow with explicit privacy disclosures.
+                  Litigants often seek legal counsel under stress. For Advocate Jitendra Agrawal's practice, I structured practice areas across High Court and trial jurisdictions and converted dense intake forms into a streamlined consultation booking flow with explicit chamber and virtual options.
                 </p>
               </div>
             </div>

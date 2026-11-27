@@ -196,28 +196,29 @@ export const PROJECTS: Project[] = [
     id: "law-firm-website",
     number: "03",
     category: "WEB DESIGN AND BOOKING",
-    titlePrimary: "Law Firm Corporate &",
-    titleItalic: "Consultation Website",
-    summary: "A corporate law firm website that helps visitors understand the firm’s services and request a consultation.",
-    description: "Structured to guide prospective corporate and private clients through practice areas, advocate profiles, case records, and an intuitive consultation booking workflow. Built to bridge client anxiety and complex legal services through clear visual hierarchy and straightforward consultation scheduling.",
+    titlePrimary: "Jitendra Advocates",
+    titleItalic: "Legal Practice",
+    summary: "A legal practice web platform for Jitendra Advocates that helps visitors explore civil and criminal litigation services and schedule consultations.",
+    description: "Designed and developed for Advocate Jitendra Agrawal, featuring comprehensive legal practice services across civil law, criminal defence, property litigation, and Rajasthan High Court appellate matters. The platform translates complex legal proceedings into transparent client pathways and provides a streamlined consultation booking workflow.",
     technologies: ["HTML5", "CSS3 / Modern Layouts", "JavaScript", "Responsive Design", "Form Validation"],
     caseStudyUrl: "/projects#law-firm-website",
+    demoUrl: "https://jitendraadvocates.netlify.app/",
     hasPublicRepo: false,
     caseStudy: {
-      userAndProblem: "Prospective legal clients are frequently overwhelmed by dense legal jargon, opaque fee structures, and fragmented inquiry forms. They need immediate clarity on legal specialties, lawyer credentials, and an unhurried, friction-free way to request a consultation.",
-      whatBuiltAndWorkflow: "A responsive corporate web presence featuring practice areas (Corporate Law, Intellectual Property, Civil Litigation, Dispute Resolution), partner profiles with verifiable achievements, and a 3-step consultation request workflow capturing case jurisdiction, urgency, and preferred conference times.",
-      keyImplementationDecision: "Client-centric information architecture: Rather than starting with firm history, the homepage prioritizes client dilemma categorization ('I need help with: Contract / IP / Litigation') leading directly into specialized consultation booking with clear privacy disclosures.",
-      evidenceNotes: "Internal case study on this portfolio showcasing wireframe flows, interactive mockups of the booking intake modal, and information architecture diagrams.",
+      userAndProblem: "Litigants and corporate clients needing legal counsel in civil disputes, criminal proceedings, or Rajasthan High Court matters often face confusing court terminologies, unclear fee structures, and friction when seeking urgent consultation.",
+      whatBuiltAndWorkflow: "A responsive legal practice website for Advocate Jitendra Agrawal showcasing specialized practice areas (Civil Law & Property Litigation, Criminal Defence & Bail Advocacy, Rajasthan High Court Matters, Revenue & Consumer Courts) with a 3-step consultation booking flow capturing case jurisdiction, urgency, and preferred conference times.",
+      keyImplementationDecision: "Jurisdiction & practice area taxonomy: Rather than standard generic contact forms, the site categorizes cases across trial and appellate courts, routing prospective clients to specific preliminary intake consultations with clear office directions.",
+      evidenceNotes: "Live production website deployed at https://jitendraadvocates.netlify.app/ showcasing full practice directories, lawyer credentials, and active appointment booking flows.",
       metricsOrOutcomes: [
-        "Streamlined 3-step intake workflow reducing form completion friction",
-        "Accessible, high-contrast typography adhering to WCAG standards",
-        "Modular service cards with client-oriented outcome previews"
+        "Live deployed website at https://jitendraadvocates.netlify.app/",
+        "Practice directory covering Rajasthan High Court, District & Sessions, and Revenue Courts",
+        "Streamlined chamber & virtual appointment scheduling system"
       ],
       architectureSteps: [
-        "Visual Hierarchy & Value Proposition (Clear practice area taxonomy)",
-        "Interactive Legal Service Explorer (Scope, process, documentation checklist)",
-        "3-Step Consultation Request System (Conflict check pre-screening)",
-        "Client Notification & Confirmation Workflow (Email summary generation)"
+        "Practice Area Directory (Civil, Criminal, High Court Appellate)",
+        "Advocate Credentials & Court Jurisdictions (Trial to Appellate)",
+        "Appointment Intake Workflow (Chamber & Virtual Consultations)",
+        "Office Location & Direct Contact Dispatch (Neem Ka Thana Chambers)"
       ]
     }
   }
